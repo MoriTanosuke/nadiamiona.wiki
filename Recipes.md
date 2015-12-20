@@ -6,17 +6,17 @@
 <table>
 <tr>
 <td></td>
-<td>Iron Ingot</td>
+<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
 </tr>
 <tr>
-<td>Iron Ingot</td>
+<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
-<td>Iron Ingot</td>
+<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
 </tr>
 <tr>
 <td></td>
-<td>Iron Ingot</td>
+<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
 </tr>
 </table>

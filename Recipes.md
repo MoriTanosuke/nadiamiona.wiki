@@ -1,0 +1,57 @@
+# Smelting
+
+# Shapeless
+
+# Shape
+
+## Utilities & Crafting pieces
+
+* Chains
+* Name tag
+* Saddle
+* Lead
+
+## Blocks
+
+* Bookshelves
+* Crate
+** Coal
+** Iron
+** Gold
+** Diamonds
+** Fish
+** Cookies
+** Carrots
+** Potatoes
+** ...
+* Bar
+** Spruce
+** Jungle
+** Acacia
+** Birch
+** Dark Oak
+** Oak
+* Walls
+** Cobblestone
+** Stone Bricks
+** Bricks
+** Leaves
+
+## Armor
+
+* Iron Horse Armor
+* Gold Horse Armor
+* Diamond Horse Armor
+* Chain Chestplate
+* Chain Leggings
+* Chain Helmet
+* Chain Boots
+
+## Tools
+
+* Emerald Pickaxe
+* Emerald Axe
+* Emerald Hoe
+* Emerald Shovel
+* Emerald Sword
+* Emerald Battle Axe

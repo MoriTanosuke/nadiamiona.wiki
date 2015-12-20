@@ -1,8 +1,4 @@
-# Smelting
-
-# Shapeless
-
-# Shape
+# Crafting
 
 ## Utilities & Crafting pieces
 
@@ -55,3 +51,13 @@
 * Emerald Shovel
 * Emerald Sword
 * Emerald Battle Axe
+
+# Shapeless
+
+* Diamond > Emerald
+* Emerald > Diamond
+
+# Smelting
+
+* Poisonous Potato > Potato
+* Rotten Flesh > Beef

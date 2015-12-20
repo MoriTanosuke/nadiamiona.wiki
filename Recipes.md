@@ -11,27 +11,27 @@
 
 * Bookshelves
 * Crate
-** Coal
-** Iron
-** Gold
-** Diamonds
-** Fish
-** Cookies
-** Carrots
-** Potatoes
-** ...
+  * Coal
+  * Iron
+  * Gold
+  * Diamonds
+  * Fish
+  * Cookies
+  * Carrots
+  * Potatoes
+  * ...
 * Bar
-** Spruce
-** Jungle
-** Acacia
-** Birch
-** Dark Oak
-** Oak
+  * Spruce
+  * Jungle
+  * Acacia
+  * Birch
+  * Dark Oak
+  * Oak
 * Walls
-** Cobblestone
-** Stone Bricks
-** Bricks
-** Leaves
+  * Cobblestone
+  * Stone Bricks
+  * Bricks
+  * Leaves
 
 ## Armor
 

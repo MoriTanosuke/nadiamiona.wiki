@@ -3,6 +3,23 @@
 ## Utilities & Crafting pieces
 
 * Chains
+<table>
+<tr>
+<td></td>
+<td>Iron Ingot</td>
+<td></td>
+</tr>
+<tr>
+<td>Iron Ingot</td>
+<td></td>
+<td>Iron Ingot</td>
+</tr>
+<tr>
+<td></td>
+<td>Iron Ingot</td>
+<td></td>
+</tr>
+</table>
 * Name tag
 * Saddle
 * Lead

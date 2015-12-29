@@ -190,12 +190,12 @@
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 </table>
@@ -208,12 +208,12 @@
 </tr>
 <tr>
 <td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 </table>
@@ -226,12 +226,12 @@
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 </table>
@@ -244,12 +244,12 @@
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 </table>
@@ -257,35 +257,35 @@
 <table>
 <tr>
 <td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 <td></td>
+</tr>
+<tr>
+<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 </table>
 * Emerald Battle Axe
 <table>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+</tr>
+<tr>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/emerald.png" height="32" alt="Emerald"/></td>
 <td></td>
 </tr>
 </table>

@@ -6,17 +6,17 @@
 <table>
 <tr>
 <td></td>
-<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://raw.githubusercontent.com/MoriTanosuke/nadiamiona/master/docs/items/iron_ingot.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
 </tr>
 <tr>
-<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://raw.githubusercontent.com/MoriTanosuke/nadiamiona/master/docs/items/iron_ingot.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
-<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://raw.githubusercontent.com/MoriTanosuke/nadiamiona/master/docs/items/iron_ingot.png" height="32" alt="Iron Ingot"/></td>
 </tr>
 <tr>
 <td></td>
-<td><img src="http://hydra-media.cursecdn.com/minecraft.gamepedia.com/0/0a/Iron_Ingot.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://raw.githubusercontent.com/MoriTanosuke/nadiamiona/master/docs/items/iron_ingot.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
 </tr>
 </table>

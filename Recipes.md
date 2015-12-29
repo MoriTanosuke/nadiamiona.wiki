@@ -41,7 +41,7 @@
 * Saddle
 <table>
 <tr>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Iron Ingot"/></td>
 <td></td>
 <td></td>
 </tr>

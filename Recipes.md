@@ -333,3 +333,20 @@
 
 * Poisonous Potato > Potato
 * Rotten Flesh > Beef
+
+# Food
+
+* Beer
+* Multivitamin Juice
+* Chocolate Milk
+* Toast
+* Sandwich
+  * Chicken Sandwich
+  * Ham Sandwich
+  * Roastbeef Sandwich
+  * Salmon Sandwich
+* Egg Toast
+* Pumpkin Juice
+* Dark Beer
+* Eggnog
+* Cereals

@@ -337,16 +337,16 @@
 # Food
 
 * Beer
-* Multivitamin Juice
+* Cereals
 * Chocolate Milk
-* Toast
+* Dark Beer
+* Eggnog
+* Multivitamin Juice
+* Pumpkin Juice
+* Toast 
+* Egg Toast
 * Sandwich
   * Chicken Sandwich
   * Ham Sandwich
   * Roastbeef Sandwich
   * Salmon Sandwich
-* Egg Toast
-* Pumpkin Juice
-* Dark Beer
-* Eggnog
-* Cereals

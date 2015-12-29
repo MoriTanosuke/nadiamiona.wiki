@@ -41,14 +41,14 @@
 * Saddle
 <table>
 <tr>
-<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Iron Ingot"/></td>
-<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Iron Ingot"/></td>
-<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Leather"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Leather"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Leather"/></td>
 </tr>
 <tr>
-<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Leather"/></td>
 <td></td>
-<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Iron Ingot"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/leather.png" height="32" alt="Leather"/></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/MoriTanosuke/nadiamiona/master/docs/items/iron_ingot.png" height="32" alt="Iron Ingot"/></td>
@@ -184,9 +184,9 @@
 * Emerald Pickaxe
 <table>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 </tr>
 <tr>
 <td></td>
@@ -202,12 +202,12 @@
 * Emerald Axe
 <table>
 <tr>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 <td></td>
 </tr>
 <tr>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 <td></td>
 <td></td>
 </tr>
@@ -220,8 +220,8 @@
 * Emerald Hoe
 <table>
 <tr>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 <td></td>
 </tr>
 <tr>
@@ -239,7 +239,7 @@
 <table>
 <tr>
 <td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/diamond.png" height="32" alt="Diamond"/></td>
 <td></td>
 </tr>
 <tr>

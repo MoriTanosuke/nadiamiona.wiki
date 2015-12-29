@@ -28,13 +28,13 @@
 <td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/string.png" height="32" alt="String"/></td>
 </tr>
 <tr>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/paper.png" height="32" alt="Paper"/></td>
 <td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/paper.png" height="32" alt="Paper"/></td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/paper.png" height="32" alt="Paper"/></td>
+<td><img src="https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/items/paper.png" height="32" alt="Paper"/></td>
 <td></td>
 </tr>
 </table>

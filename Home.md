@@ -8,4 +8,12 @@ This mod aims to solve this little annoyances and give you more options to play.
 
 * [[Recipes]]
 
+## Screenshots
+
+![Blocks](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/blocks.png)
+
+![Crates](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/crates.png)
+
+![Fences](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/fences.png)
+
 [0]: https://minecraft.net/

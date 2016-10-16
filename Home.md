@@ -16,4 +16,6 @@ This mod aims to solve this little annoyances and give you more options to play.
 
 ![Fences](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/fences.png)
 
+![Tools](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/tools.png)
+
 [0]: https://minecraft.net/

@@ -18,4 +18,6 @@ This mod aims to solve this little annoyances and give you more options to play.
 
 ![Tools](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/tools.png)
 
+![Wool Stairs](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/wool_stairs.png)
+
 [0]: https://minecraft.net/

@@ -77,6 +77,7 @@
 
 ## Blocks
 
+* Wool Stairs
 * Bookshelves
 <table>
 <tr>

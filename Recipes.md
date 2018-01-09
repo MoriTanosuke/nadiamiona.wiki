@@ -20,6 +20,7 @@
 <td></td>
 </tr>
 </table>
+
 * Name tag
 <table>
 <tr>
@@ -38,6 +39,7 @@
 <td></td>
 </tr>
 </table>
+
 * Saddle
 <table>
 <tr>
@@ -56,6 +58,7 @@
 <td><img src="https://raw.githubusercontent.com/MoriTanosuke/nadiamiona/master/docs/items/iron_ingot.png" height="32" alt="Iron Ingot"/></td>
 </tr>
 </table>
+
 * Lead
 <table>
 <tr>
@@ -95,6 +98,7 @@
 <td></td>
 </tr>
 </table>
+
 * Bookshelves
 <table>
 <tr>
@@ -113,6 +117,7 @@
 <td></td>
 </tr>
 </table>
+
 * Crate
 <table>
 <tr>
@@ -131,6 +136,7 @@
 <td></td>
 </tr>
 </table>
+
   * Coal
 <table>
 <tr>
@@ -149,6 +155,7 @@
 <td></td>
 </tr>
 </table>
+
   * Iron
   * Gold
   * Diamonds
@@ -190,6 +197,7 @@
 <td></td>
 </tr>
 </table>
+
 * Gold Horse Armor
 <table>
 <tr>
@@ -208,6 +216,7 @@
 <td></td>
 </tr>
 </table>
+
 * Diamond Horse Armor
 <table>
 <tr>
@@ -226,6 +235,7 @@
 <td></td>
 </tr>
 </table>
+
 * Chain Chestplate
 * Chain Leggings
 * Chain Helmet
@@ -251,6 +261,7 @@
 <td></td>
 </tr>
 </table>
+
 * Emerald Axe
 <table>
 <tr>
@@ -269,6 +280,7 @@
 <td></td>
 </tr>
 </table>
+
 * Emerald Hoe
 <table>
 <tr>
@@ -287,6 +299,7 @@
 <td></td>
 </tr>
 </table>
+
 * Emerald Shovel
 <table>
 <tr>
@@ -305,6 +318,7 @@
 <td></td>
 </tr>
 </table>
+
 * Emerald Sword
 <table>
 <tr>
@@ -323,6 +337,7 @@
 <td></td>
 </tr>
 </table>
+
 * Emerald Battle Axe
 <table>
 <tr>

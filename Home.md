@@ -4,10 +4,6 @@ If you play [Minecraft][0] long enough, you notice that it is lacking some featu
 
 This mod aims to solve this little annoyances and give you more options to play.
 
-## Content
-
-* [[Recipes]]
-
 ## Screenshots
 
 ![Blocks](https://github.com/MoriTanosuke/nadiamiona/blob/master/docs/screenshots/blocks.png)
